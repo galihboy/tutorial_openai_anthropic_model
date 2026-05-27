@@ -1,0 +1,68 @@
+# Minimal .gitignore for this tutorial project (extended)
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment files
+.env*
+!.env.example
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Type checkers / caches
+.mypy_cache/
+.pytype/
+.pyrightcache/
+
+# PEP 582 (PEP 582 -- Python local packages)
+__pypackages__/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDE / editors
+.idea/
+.vscode/
+*.swo
+*.swp
+
+# Logs / temp
+*.log
+*.tmp
+temp/
+.cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+
+# Installer / pip
+pip-log.txt
+pip-delete-this-directory.txt
